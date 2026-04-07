@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-primary: #7c3aed; /* Purple 600 */
+    --color-primary-light: #8b5cf6; /* Purple 500 */
+    --color-primary-dark: #6d28d9; /* Purple 700 */
+
+    --color-accent: #eab308; /* Yellow 500 */
+    --color-accent-light: #fef08a; /* Yellow 200 */
+    --color-accent-dark: #ca8a04; /* Yellow 600 */
+    
+    /* Background colors for an elegant look */
+    --color-bg-light: #f8fafc;
+    --color-text-main: #0f172a;
+    --color-text-muted: #475569;
+  }
+
+  body {
+    @apply bg-[var(--color-bg-light)] text-[var(--color-text-main)] font-sans antialiased;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom utility for glassmorphism */
+.glass-effect {
+  @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-lg;
+}
