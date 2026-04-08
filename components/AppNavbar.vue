@@ -3,6 +3,7 @@
     <div class="container mx-auto px-6 lg:px-12 flex justify-between items-center max-w-7xl">
       <!-- Logo -->
       <NuxtLink to="/" class="flex items-center gap-2">
+        <NuxtImg src="/images/mozzy.png" alt="Mozzy POS" class="w-12 h-12" />
         <div class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-primary to-accent-dark">Mozzy POS</div>
       </NuxtLink>
 

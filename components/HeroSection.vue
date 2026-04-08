@@ -38,13 +38,16 @@
                 <div class="w-2.5 h-2.5 rounded-full bg-green-400"></div>
               </div>
             </div>
-            <div class="text-center mt-8">
+            <!-- <div class="text-center mt-8">
               <h3 class="text-2xl font-semibold text-gray-300 mb-2">Mozzy POS Dashboard</h3>
               <p class="text-gray-400">Beautiful interactions start here.</p>
+            </div> -->
+            <div class="mt-10">
+              <NuxtImg src="/images/mockup1.png" alt="Mozzy POS" class="w-full h-full" />
             </div>
-            <div class="absolute bottom-10 left-10 w-32 h-16 bg-primary/20 rounded-md animate-pulse"></div>
-            <div class="absolute bottom-10 left-48 w-48 h-32 bg-accent/20 rounded-md animate-pulse" style="animation-delay: 500ms"></div>
-            <div class="absolute top-20 right-10 w-64 h-48 bg-gray-100 rounded-md"></div>
+            <!-- <div class="absolute bottom-10 left-10 w-32 h-16 bg-primary/20 rounded-md animate-pulse"></div> -->
+            <!-- <div class="absolute bottom-10 left-48 w-48 h-32 bg-accent/20 rounded-md animate-pulse" style="animation-delay: 500ms"></div> -->
+            <!-- <div class="absolute top-20 right-10 w-64 h-48 bg-gray-100 rounded-md"></div> -->
           </div>
         </div>
       </div>
