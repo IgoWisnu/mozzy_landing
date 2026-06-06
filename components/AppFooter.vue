@@ -20,10 +20,10 @@
         <div>
           <h4 class="font-semibold text-gray-900 mb-4">Quick Links</h4>
           <ul class="space-y-3 text-sm text-gray-500">
-            <li><a href="#about" class="hover:text-primary transition-colors">About Us</a></li>
-            <li><a href="#features" class="hover:text-primary transition-colors">Features</a></li>
-            <li><a href="#cta" class="hover:text-primary transition-colors">Pricing</a></li>
-            <li><a href="#" class="hover:text-primary transition-colors">Blog</a></li>
+            <li><NuxtLink to="/#about" class="hover:text-primary transition-colors">About Us</NuxtLink></li>
+            <li><NuxtLink to="/features" class="hover:text-primary transition-colors">Features</NuxtLink></li>
+            <li><NuxtLink to="/pricing" class="hover:text-primary transition-colors">Pricing</NuxtLink></li>
+            <li><NuxtLink to="#" class="hover:text-primary transition-colors">Blog</NuxtLink></li>
           </ul>
         </div>
 
